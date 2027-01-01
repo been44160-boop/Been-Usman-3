@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NABILAH ❤️ Page 4</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(135deg,#26000e,#79002f,#d12b69);
+font-family:Georgia,serif;
+color:white;
+overflow-x:hidden;
+}
+
+.heart{
+position:fixed;
+top:-30px;
+color:#ffb4ce;
+pointer-events:none;
+animation:fall linear infinite;
+z-index:1;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+.container{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:25px;
+position:relative;
+z-index:2;
+}
+
+h1{
+font-size:40px;
+color:#ffd5e5;
+text-shadow:0 0 20px #ff6a9e;
+margin-bottom:25px;
+}
+
+.card{
+max-width:550px;
+padding:30px 22px;
+background:#ffffff12;
+border:2px solid #ffb3ca;
+border-radius:25px;
+box-shadow:0 0 35px #ff5c9566;
+line-height:2;
+}
+
+.card h2{
+color:#ffcfdf;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+}
+
+.signature{
+margin-top:30px;
+font-size:23px;
+font-style:italic;
+color:#ffe0a6;
+text-shadow:0 0 12px gold;
+}
+
+button{
+margin:25px 5px 0;
+padding:14px 25px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#ff397d,#ff9cba);
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.footer{
+margin-top:25px;
+font-size:13px;
+color:#ffd1df;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>❤️ NABILAH ❤️</h1>
+
+<div class="card">
+
+<h2>Saƙo Daga Zuciyata 💕</h2>
+
+<p>
+
+NABILAH!
+
+Gaskiya na yi ƙoƙari sosai wajen ganin na samu damar yin magana da ke.
+
+Amma hakan ya kasance abu mai wahala a gare ni.
+
+Ba wai don wani abu ba, sai don irin mutunci da tarbiyyar da kike da su.
+
+Abin da nake so ki fahimta shi ne, ba na son in cika ki da surutu domin ba na son wani abu da zai wahalar min da ke ko ya sa minke cikin damuwa.
+
+Ina son ki san cewa ina girmama ki da mutuncinki.
+
+Ina fatan za ki bani damar mufara mgana dake cikin nutsuwa.
+
+Ba zan matsa miki ba, domin ra'ayinki yana da muhimmanci.
+
+Idan kika amince da mu fara tattaunawa, zan yi farin ciki sosai.
+
+Allah ya kiyaye miki mutuncinki,
+ya ƙara miki farin ciki da nasar.
+  
+  
+    I LOVE YOU</>
+
+</p>
+
+<h2 style="margin-top:25px">
+💕 Na gode da karanta saƙona 💕
+</h2>
+
+</div>
+
+<div class="signature">
+FROM BEEN USMAN ❤️
+</div>
+
+<div>
+<button onclick="location.href='page 3.html'">
+← Page 3
+</button>
+
+<button onclick="location.href='index.html'">
+Home 💕
+</button>
+</div>
+
+<div class="footer">
+An ƙirƙira wannan shafi na musamman domin NABILAH 🌹
+</div>
+
+</div>
+
+<script>
+function createHeart(){
+
+const h=document.createElement("div");
+
+h.className="heart";
+h.innerHTML=["💕","❤️","💗","💖"][Math.floor(Math.random()*4)];
+
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(15+Math.random()*25)+"px";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),9000);
+
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NABILAH 💕 | Been Usman</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+min-height:100vh;
+font-family:Georgia,serif;
+background:radial-gradient(circle at top,#a52b69,#380026,#09000e);
+color:white;
+overflow:hidden;
+}
+
+.heart{
+position:fixed;
+top:-30px;
+color:#ff8cbd;
+animation:fall 6s linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh) rotate(360deg)}
+}
+
+.container{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:25px;
+}
+
+h1{
+font-size:45px;
+color:#ffc2dc;
+text-shadow:0 0 25px #ff168a;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px pink}
+to{text-shadow:0 0 35px #ff1493}
+}
+
+.card{
+margin-top:30px;
+padding:30px 20px;
+max-width:500px;
+background:#ffffff12;
+border:1px solid #ff9ac8;
+border-radius:25px;
+box-shadow:0 0 30px #ff168a55;
+line-height:2;
+}
+
+button{
+margin-top:30px;
+padding:15px 35px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#ff338c,#ff8cbd);
+color:white;
+font-size:17px;
+cursor:pointer;
+box-shadow:0 0 20px #ff4c9c;
+}
+
+button:active{
+transform:scale(.95);
+}
+
+small{
+margin-top:25px;
+color:#ffc4dc;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💕 NABILAH 💕</h1>
+
+<div class="card">
+<h2>🌹 Barka da zuwa 🌹</h2>
+
+<p>
+Wannan shafi ne na musamman da aka ƙirƙira domin ke NABILAH.
+
+Ba kowa ne yake samun shafi na musamman irin wannan ba.
+
+Akwai saƙonni masu daɗi da kalamai daga zuciya
+da nake son ki karanta.
+
+Ki buɗe zuciyarki, ki karanta cikin nutsuwa. ❤️
+</p>
+</div>
+
+<!-- LINK ZUWA PAGE 2 -->
+<button onclick="window.location.href='./page 2.html'">
+❤️ OPEN MY HEART ❤️
+</button>
+
+<small>Specially created by BEEN USMAN</small>
+
+</div>
+
+<script>
+function heart(){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="💕";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(15+Math.random()*30)+"px";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),9000);
+}
+setInterval(heart,300);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NABILAH - Page 2 💕</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+min-height:100vh;
+background:linear-gradient(140deg,#17002b,#72145d,#d52d83);
+font-family:Georgia,serif;
+color:white;
+overflow-x:hidden;
+}
+
+.heart{
+position:fixed;
+top:-30px;
+color:#ffb4dc;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh) rotate(360deg)}
+}
+
+.container{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+padding:25px;
+}
+
+h1{
+font-size:38px;
+color:#ffc5e1;
+text-shadow:0 0 20px pink;
+margin-bottom:25px;
+}
+
+.card{
+max-width:520px;
+padding:30px 22px;
+border:2px solid #ff9ed0;
+border-radius:25px;
+background:#ffffff15;
+box-shadow:0 0 35px #ff56ae66;
+line-height:2;
+}
+
+.card h2{
+color:#ffb8db;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+}
+
+.signature{
+margin-top:25px;
+font-style:italic;
+color:#ffd0e6;
+font-size:20px;
+}
+
+button{
+margin:20px 5px 0;
+padding:13px 25px;
+border:0;
+border-radius:30px;
+background:#ff5ba7;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌹 NABILAH 🌹</h1>
+
+<div class="card">
+
+<h2>💕 Ke Ta Musamman Ce 💕</h2>
+
+<p>
+NABILAH!
+
+Gaskiya akwai abubuwa da dama da suke burge ni a tare da ke.
+
+Ga ƙoƙari, ga kyau, ga hankali,
+ga tarbiyya, ga mutunci.
+
+Amma abin da ya fi ɗaukar hankalina shi ne irin tarbiyyar da iyayenki suka baki.
+
+Na fahimci cewa kyawun mutum ba ya ƙarewa a fuska kawai.
+
+Hali nagari, nutsuwa da mutunci su ne suke ƙara wa mutum daraja.
+
+Ina girmama irin wannan hali naki sosai.
+
+Ba wai ina yaba miki ne don kawai in burge ki ba,
+ina faɗin abin da na fahimta ne game da ke.
+
+Allah ya ƙara miki tarbiyya, hankali da nasara a rayuwa.
+
+</p>
+
+</div>
+
+<div class="signature">
+Daga zuciyar Been Usman ❤️
+</div>
+
+<div>
+<button onclick="location.href='index.html'">
+← Baya
+</button>
+
+<button onclick="location.href='page 3.html'">
+Page 3 → 💕
+</button>
+</div>
+
+</div>
+
+<script>
+function createHeart(){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="💕";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(15+Math.random()*25)+"px";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),9000);
+}
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>

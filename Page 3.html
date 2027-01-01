@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NABILAH - Page 3 💖</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+background:linear-gradient(135deg,#05052b,#24104c,#701b70);
+font-family:Georgia,serif;
+color:white;
+overflow-x:hidden;
+}
+
+.heart{
+position:fixed;
+top:-30px;
+color:#ff8acb;
+animation:fall linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+.container{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:25px;
+}
+
+h1{
+font-size:37px;
+color:#ffb9e4;
+text-shadow:0 0 20px #ff42bc;
+margin-bottom:25px;
+}
+
+.card{
+max-width:530px;
+padding:30px 22px;
+background:#ffffff12;
+border:1px solid #d98bff;
+border-radius:25px;
+box-shadow:0 0 30px #ad45ff66;
+line-height:2;
+}
+
+.card h2{
+color:#eab2ff;
+margin-bottom:20px;
+}
+
+p{
+font-size:18px;
+}
+
+.signature{
+margin-top:25px;
+color:#ffc1e8;
+font-size:20px;
+font-style:italic;
+}
+
+button{
+margin:20px 5px 0;
+padding:14px 25px;
+border:none;
+border-radius:30px;
+background:linear-gradient(90deg,#9d39d6,#ed55aa);
+color:white;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 0 15px #d65cff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💜 NABILAH 💜</h1>
+
+<div class="card">
+
+<h2>Abin Da Na Fahimta Game Da Ke</h2>
+
+<p>
+Hakika, ba ni kaɗai nake neman damar yin magana da ke ba.
+
+Ina ganin akwai mutane da yawa da suke son samun damar kusantowa domin su samun magana da ke ki.
+
+Amma tarbiyyar da iyayenki suka baki da kuma yadda kike kula da mutuncinki, abu ne da yake sa mutane da yawa jin nauyin zuwa su fara magana da ke.
+
+Ni kuma na ga samun lambar ki zai fi min sauƙi wajen samun damar fara magana dake  cikin mutunci.
+
+Ba na son in cika ki da surutu ko in takura miki.
+
+Ina son komai ya kasance cikin nutsuwa, girmamawa da fahimtar juna.
+
+Domin a ganina, mutum mai daraja ya cancanci a kusance shi da mutunci.
+
+</p>
+
+</div>
+
+<div class="signature">
+💕 BEEN USMAN 💕
+</div>
+
+<div>
+
+<button onclick="location.href='page 2.html'">
+← Page 2
+</button>
+
+<button onclick="location.href='page 4.html'">
+Page 4 ❤️ →
+</button>
+
+</div>
+
+</div>
+
+<script>
+function createHeart(){
+
+let h=document.createElement("div");
+
+h.className="heart";
+h.innerHTML="💕";
+
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(15+Math.random()*25)+"px";
+h.style.animationDuration=(4+Math.random()*5)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>h.remove(),9000);
+
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
